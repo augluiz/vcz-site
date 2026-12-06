@@ -15240,7 +15240,7 @@ window.CEPEA_DATA = {
       ],
       "ok": true,
       "coleta_erro": "nenhuma linha de preço reconhecida na tabela",
-      "coleta_erro_em": "2026-12-05"
+      "coleta_erro_em": "2026-12-06"
     },
     {
       "id": "mandioca",
@@ -18552,7 +18552,7 @@ window.CEPEA_DATA = {
       ],
       "ok": true,
       "coleta_erro": "tabela 'imagenet-indicador1' não encontrada",
-      "coleta_erro_em": "2026-12-05"
+      "coleta_erro_em": "2026-12-06"
     },
     {
       "id": "ovos",
@@ -21854,8 +21854,8 @@ window.CEPEA_DATA = {
         }
       ],
       "ok": true,
-      "coleta_erro": "nenhuma linha de preço reconhecida na tabela",
-      "coleta_erro_em": "2026-12-05"
+      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/suino.aspx\", waiting until \"domcontentloaded\"\n",
+      "coleta_erro_em": "2026-12-06"
     },
     {
       "id": "tilapia",
@@ -23422,7 +23422,9 @@ window.CEPEA_DATA = {
           "preco": 9.3
         }
       ],
-      "ok": true
+      "ok": true,
+      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/tilapia.aspx\", waiting until \"domcontentloaded\"\n",
+      "coleta_erro_em": "2026-12-06"
     },
     {
       "id": "trigo",
@@ -25149,7 +25151,9 @@ window.CEPEA_DATA = {
           "preco": 1568.31
         }
       ],
-      "ok": true
+      "ok": true,
+      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/trigo.aspx\", waiting until \"domcontentloaded\"\n",
+      "coleta_erro_em": "2026-12-06"
     }
   ]
 };
