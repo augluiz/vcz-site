@@ -696,28 +696,42 @@
 
   .sobre-servico-items li.destaque::before { color: var(--gold); }
 
-  /* Grid 3x3 dos 9 serviços, no estilo de card escuro do material do
-     portfolio (mesmo padrão de /servicos.html), compacto pra caber
-     nesta coluna — título + texto breve, sempre visíveis. */
-  .sobre-servicos-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  /* 3 pilares que agrupam os 9 serviços do portfólio 2026. Cada serviço
+     traz o termo técnico + o ganho direto para o negócio, para falar
+     tanto com o gerente comercial quanto com o dono da empresa. */
+  .pilares { display: flex; flex-direction: column; gap: 12px; }
 
-  .sobre-mini-card {
+  .pilar-card {
     background: rgba(255,255,255,0.04);
     border: 1px solid rgba(183,160,115,0.15);
-    border-top: 2px solid var(--gold);
+    border-left: 2px solid var(--gold);
     border-radius: 6px;
-    padding: 0.9rem 0.8rem;
+    padding: 1.1rem 1.2rem 1rem;
     box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
   }
-  .sobre-mini-card:hover {
+  .pilar-card:hover {
     background: rgba(255,255,255,0.07);
     border-color: rgba(183,160,115,0.3);
     box-shadow: 0 12px 28px rgba(0,0,0,0.3);
-    transform: translateY(-3px);
   }
 
-  .sobre-mini-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.7rem; }
+  .pilar-header { display: flex; align-items: center; gap: 12px; margin-bottom: 0.8rem; }
+  .pilar-num { font-family: 'DM Mono', monospace; font-size: 9.5px; letter-spacing: 0.1em; color: var(--gold-aged); margin-left: auto; align-self: flex-start; }
+  .pilar-title { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 700; color: var(--warm-white); line-height: 1.2; }
+  .pilar-promessa { font-size: 12px; color: var(--gold-light); font-weight: 400; margin-top: 2px; }
+
+  .pilar-lista { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
+  .pilar-lista li { font-size: 12.5px; font-weight: 300; color: var(--steel); line-height: 1.55; padding-left: 14px; position: relative; }
+  .pilar-lista li::before { content: ''; position: absolute; left: 0; top: 0.72em; width: 7px; height: 1px; background: var(--gold-aged); }
+  .pilar-lista strong { color: var(--fog); font-weight: 500; }
+
+  .pilares-link {
+    align-self: flex-start;
+    font-family: 'DM Mono', monospace; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--gold); text-decoration: none; margin-top: 0.4rem;
+  }
+  .pilares-link:hover { color: var(--gold-light); }
 
   .sobre-mini-icon {
     width: 30px; height: 30px;
@@ -731,11 +745,6 @@
     flex-shrink: 0;
   }
 
-  .sobre-mini-num { font-family: 'DM Mono', monospace; font-size: 9.5px; letter-spacing: 0.1em; color: var(--gold-aged); }
-
-  .sobre-mini-title { font-family: 'Cormorant Garamond', serif; font-size: 16px; font-weight: 700; color: var(--warm-white); line-height: 1.25; margin-bottom: 0.4rem; }
-
-  .sobre-mini-desc { font-size: 10.5px; font-weight: 300; color: var(--steel); line-height: 1.5; }
 
   /* ── ENTREGÁVEIS ─────────────────────────────── */
   #entregas { background: var(--navy); padding: 52px 5vw; }
@@ -1512,7 +1521,7 @@
     50% { opacity: 0.3; }
   }
 
-  .pratica-texto { flex-shrink: 0; }
+  .pratica-texto { flex: 1; max-width: 460px; }
 
   .pratica-title {
     font-family: 'Cormorant Garamond', serif;
@@ -1574,8 +1583,36 @@
 
   .pratica-link:hover { background: rgba(200,146,42,0.08); border-color: var(--gold); }
 
-  @media (max-width: 768px) {
-    .pratica-inner { flex-direction: column; align-items: flex-start; }
+  .pratica-desc {
+    font-size: 13.5px; font-weight: 300; color: var(--steel); line-height: 1.7;
+    max-width: 420px; margin: 0.9rem 0 1.4rem;
+  }
+  .pratica-desc strong { color: var(--fog); font-weight: 500; }
+  .pratica-faixa .pratica-chips { margin-bottom: 1.6rem; }
+
+  /* Prévia clicável do painel — screenshot real (ceasa-preview.jpg) */
+  .pratica-preview {
+    display: block; position: relative; flex: 1.25; min-width: 0;
+    border: 1px solid rgba(200,146,42,0.35); border-radius: 6px; overflow: hidden;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+  .pratica-preview img { display: block; width: 100%; height: auto; }
+  .pratica-preview::after {
+    content: 'Abrir painel ao vivo →';
+    position: absolute; inset: auto 0 0 0;
+    padding: 2.2rem 1.2rem 0.9rem;
+    background: linear-gradient(0deg, rgba(13,27,42,0.95) 0%, rgba(13,27,42,0) 100%);
+    font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--gold-light);
+    opacity: 0; transition: opacity 0.3s ease;
+  }
+  .pratica-preview:hover { transform: translateY(-4px); border-color: var(--gold); box-shadow: 0 30px 70px rgba(0,0,0,0.55); }
+  .pratica-preview:hover::after { opacity: 1; }
+
+  @media (max-width: 900px) {
+    .pratica-inner { flex-direction: column; align-items: stretch; }
+    .pratica-preview::after { opacity: 1; }
   }
 
   /* ── DIAGNÓSTICO FAIXA ─────────────────────────── */
@@ -1600,7 +1637,7 @@
     color: var(--warm-white);
     line-height: 1.2;
     margin-top: 0.8rem;
-    max-width: 560px;
+    max-width: 680px;
   }
 
   .diag-title em { font-style: italic; color: var(--gold); }
@@ -1610,16 +1647,16 @@
     font-weight: 300;
     color: var(--steel);
     margin-top: 1rem;
-    max-width: 480px;
+    max-width: 560px;
     line-height: 1.75;
   }
 
   .diag-cta {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    gap: 0.75rem;
-    flex-shrink: 0;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.4rem;
+    margin-top: 2rem;
   }
 
   .diag-hint {
@@ -1630,8 +1667,94 @@
     color: var(--steel);
   }
 
-  @media (max-width: 768px) {
-    .diag-inner { flex-direction: column; align-items: flex-start; }
+  .diag-texto { flex: 1 1 0; min-width: 0; }
+
+  /* Pilares em lista: ícone | título + resumo | número — linhas largas,
+     títulos numa linha só. Mesmo acabamento dos cards de serviço. */
+  .diag-pilares { flex: 0 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+  .diag-pilares-label {
+    font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.22em;
+    text-transform: uppercase; color: var(--gold-aged); margin-bottom: 4px;
+  }
+  .diag-mini {
+    display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem;
+    text-decoration: none;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(183,160,115,0.15);
+    border-left: 2px solid var(--gold);
+    border-radius: 6px;
+    padding: 0.95rem 1.1rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .diag-mini:hover {
+    background: rgba(255,255,255,0.07);
+    border-color: rgba(183,160,115,0.3);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.3);
+    transform: translateX(4px);
+  }
+  /* Resumo das entregas na faixa do Diagnóstico: grade 2 colunas, o
+     Mapa de oportunidades (entrega do Diagnóstico) ocupa a linha toda. */
+  .diag-entregas-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 0.4rem; }
+  .diag-ent {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(183,160,115,0.15);
+    border-left: 2px solid var(--gold);
+    border-radius: 6px;
+    padding: 0.9rem 1.05rem 1rem;
+    transition: background 0.2s ease, border-color 0.2s ease;
+  }
+  .diag-ent:hover { background: rgba(255,255,255,0.07); border-color: rgba(183,160,115,0.3); }
+  .diag-ent-destaque {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, rgba(200,146,42,0.14), rgba(200,146,42,0.03));
+    border: 1px solid rgba(200,146,42,0.45); border-left: 2px solid var(--gold);
+  }
+  .diag-ent-tag { font-family: 'DM Mono', monospace; font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-light); }
+  .diag-ent-title { font-family: 'Cormorant Garamond', serif; font-size: 19px; font-weight: 700; color: var(--warm-white); line-height: 1.25; }
+  .diag-ent-destaque .diag-ent-title { font-size: 22px; margin-top: 0.25rem; }
+  .diag-ent-desc { font-size: 12.5px; font-weight: 300; color: var(--steel); line-height: 1.55; margin-top: 0.3rem; }
+  .diag-ent-destaque .diag-ent-desc { color: var(--fog); }
+  .diag-ent-nota { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-aged); margin-top: 0.9rem; }
+  @media (max-width: 600px) { .diag-entregas-grid { grid-template-columns: 1fr; } }
+
+  /* (legado) linha do tempo — não usada */
+  .diag-timeline { list-style: none; position: relative; margin-top: 0.6rem; }
+  .diag-timeline::before {
+    content: ''; position: absolute; left: 21px; top: 22px; bottom: 60px;
+    width: 1px; background: linear-gradient(180deg, rgba(200,146,42,0.25), var(--gold));
+  }
+  .diag-etapa { display: grid; grid-template-columns: 44px 1fr; gap: 1.2rem; align-items: start; padding-bottom: 1.6rem; position: relative; }
+  .diag-etapa:last-child { padding-bottom: 0; }
+  .diag-etapa-num {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--navy); border: 1px solid rgba(200,146,42,0.55); color: var(--gold);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.05em;
+    position: relative; z-index: 1;
+  }
+  .diag-etapa-title { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: var(--warm-white); line-height: 1.2; margin-top: 8px; }
+  .diag-etapa-desc { font-size: 13px; font-weight: 300; color: var(--steel); line-height: 1.6; margin-top: 4px; max-width: 480px; }
+
+  .diag-etapa-final .diag-etapa-num { background: var(--gold); color: var(--navy); border-color: var(--gold); font-weight: 500; box-shadow: 0 0 0 6px rgba(200,146,42,0.12); }
+  .diag-entrega {
+    background: linear-gradient(135deg, rgba(200,146,42,0.12), rgba(200,146,42,0.03));
+    border: 1px solid rgba(200,146,42,0.45); border-radius: 6px;
+    padding: 1rem 1.3rem 1.1rem;
+  }
+  .diag-entrega .diag-etapa-title { margin-top: 0.35rem; }
+  .diag-entrega-tag { font-family: 'DM Mono', monospace; font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-light); }
+  .diag-entrega-lista { list-style: none; margin-top: 0.6rem; display: flex; flex-direction: column; gap: 0.35rem; }
+  .diag-entrega-lista li { font-size: 13px; color: var(--fog); font-weight: 400; padding-left: 20px; position: relative; }
+  .diag-entrega-lista li::before { content: '✓'; position: absolute; left: 0; color: var(--gold); font-size: 12px; }
+  .diag-mini-corpo { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .diag-mini-num { font-family: 'DM Mono', monospace; font-size: 9.5px; letter-spacing: 0.1em; color: var(--gold-aged); align-self: start; }
+  .diag-mini-title { font-family: 'Cormorant Garamond', serif; font-size: 19px; font-weight: 700; color: var(--warm-white); line-height: 1.25; }
+  .diag-mini-desc { font-size: 12.5px; font-weight: 300; color: var(--steel); line-height: 1.5; }
+
+  @media (max-width: 1000px) {
+    .diag-inner { flex-direction: column; align-items: stretch; gap: 2.4rem; }
+    .diag-pilares { flex: none; }
   }
 
   /* ── FOOTER ───────────────────────────────────── */
@@ -1738,7 +1861,6 @@
     .contato-form { order: -1; }
     .entregas-grid { grid-template-columns: 1fr 1fr; }
     .sobre-servicos { grid-template-columns: 1fr; }
-    .sobre-servicos-grid3 { grid-template-columns: 1fr 1fr; }
     .nav-cta { display: none; }
   }
 </style>
@@ -1810,12 +1932,40 @@
   <div class="diag-inner">
     <div class="diag-texto reveal">
       <p class="section-label">Diagnóstico de Rentabilidade</p>
-      <h2 class="diag-title">Identifico onde sua margem está <em>sangrando</em> — e como recuperá-la.</h2>
-      <p class="diag-sub">Margem caindo, giro travado, sortimento sem critério — os dados existem mas não estão gerando decisão. O Diagnóstico entrega exatamente isso: onde está o problema e qual é o próximo passo.</p>
+      <h2 class="diag-title">Identificamos onde há oportunidade de <em>rentabilidade</em> no seu negócio e como ter um crescimento sustentável.</h2>
+      <p class="diag-sub">Margem, giro, sortimento e preço — os dados já existem, mas nem sempre viram decisão. O Diagnóstico mostra onde estão as maiores oportunidades e qual é o próximo passo.</p>
+      <div class="diag-cta">
+        <a href="https://wa.me/5541996242909?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20Diagn%C3%B3stico%20de%20Rentabilidade%20da%20VCZ." target="_blank" rel="noopener" class="btn-primary">Quero o Diagnóstico</a>
+        <p class="diag-hint">Conversa direta pelo WhatsApp</p>
+      </div>
     </div>
-    <div class="diag-cta reveal">
-      <a href="https://wa.me/5541996242909?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20Diagn%C3%B3stico%20de%20Rentabilidade%20da%20VCZ." target="_blank" rel="noopener" class="btn-primary">Quero o Diagnóstico</a>
-      <p class="diag-hint">Entre em contato pelo WhatsApp</p>
+    <!-- Resumo das entregas (substitui a antiga seção #entregas) -->
+    <div class="diag-pilares reveal" id="o-que-entregamos">
+      <p class="diag-pilares-label">O que entregamos</p>
+      <div class="diag-entregas-grid">
+        <div class="diag-ent diag-ent-destaque">
+          <span class="diag-ent-tag">Diagnóstico</span>
+          <p class="diag-ent-title">Mapa de oportunidades</p>
+          <p class="diag-ent-desc">Oportunidades priorizadas por impacto, com ganho estimado e plano dos primeiros passos.</p>
+        </div>
+        <div class="diag-ent">
+          <p class="diag-ent-title">Dashboards &amp; Visualizações</p>
+          <p class="diag-ent-desc">Visão gerencial clara para decidir no dia a dia.</p>
+        </div>
+        <div class="diag-ent">
+          <p class="diag-ent-title">Forecast &amp; Diarização</p>
+          <p class="diag-ent-desc">Projeção de vendas e meta por dia: você corrige o rumo antes de o mês fechar.</p>
+        </div>
+        <div class="diag-ent">
+          <p class="diag-ent-title">Estratégia de Precificação</p>
+          <p class="diag-ent-desc">Preço alinhado ao mercado, com foco em rentabilizar o portfólio.</p>
+        </div>
+        <div class="diag-ent">
+          <p class="diag-ent-title">Mix &amp; Portfólio</p>
+          <p class="diag-ent-desc">Cada produto com papel claro e contribuindo com a estratégia.</p>
+        </div>
+      </div>
+      <p class="diag-ent-nota">Tudo 100% personalizado para a realidade e o contexto do seu negócio.</p>
     </div>
   </div>
 </section>
@@ -1833,115 +1983,63 @@
       </div>
     </div>
     <div>
-      <p class="section-label reveal">Sobre os produtos</p>
+      <p class="section-label reveal">Nossos pilares</p>
 
-      <!-- Grid 3x3 dos 9 serviços do portfólio 2026 — mesmo estilo de
-           card escuro de /servicos.html, só que compacto pra caber
-           nesta coluna. Título + texto breve, sempre visíveis. -->
-      <div class="sobre-servicos-grid3 reveal" id="sobre-servicos-novo" style="margin-top: 1.2rem;">
-        <div class="sobre-mini-card">
-          <div class="sobre-mini-header">
-            <span class="sobre-mini-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></span>
-            <span class="sobre-mini-num">01</span>
-          </div>
-          <p class="sobre-mini-title">Consultoria Comercial e Estratégica</p>
-          <p class="sobre-mini-desc">Revisão da estratégia comercial, diagnóstico e plano de ação.</p>
-        </div>
-        <div class="sobre-mini-card">
-          <div class="sobre-mini-header">
-            <span class="sobre-mini-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></span>
-            <span class="sobre-mini-num">02</span>
-          </div>
-          <p class="sobre-mini-title">JBP</p>
-          <p class="sobre-mini-desc">Parceria com fornecedores: metas de venda e rentabilidade acordadas.</p>
-        </div>
-        <div class="sobre-mini-card">
-          <div class="sobre-mini-header">
-            <span class="sobre-mini-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg></span>
-            <span class="sobre-mini-num">03</span>
-          </div>
-          <p class="sobre-mini-title">Precificação</p>
-          <p class="sobre-mini-desc">Competitividade por região, com simulador de preço e rentabilidade.</p>
-        </div>
-        <div class="sobre-mini-card">
-          <div class="sobre-mini-header">
+      <!-- 3 pilares agrupando os 9 serviços do portfólio 2026.
+           Cada item: termo técnico + ganho direto para o negócio. -->
+      <div class="pilares reveal" id="sobre-servicos-novo" style="margin-top: 1.2rem;">
+        <div class="pilar-card">
+          <div class="pilar-header">
             <span class="sobre-mini-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span>
-            <span class="sobre-mini-num">04</span>
+            <div>
+              <p class="pilar-title">Estratégia &amp; Rentabilidade</p>
+              <p class="pilar-promessa">Onde estão as oportunidades de lucro e por onde começar.</p>
+            </div>
+            <span class="pilar-num">01</span>
           </div>
-          <p class="sobre-mini-title">Análise de rentabilidade</p>
-          <p class="sobre-mini-desc">Estudo de margem por categoria e SKU, com prioridade de correção.</p>
+          <ul class="pilar-lista">
+            <li><strong>Consultoria comercial e estratégica</strong> — diagnóstico e plano de ação com prioridades claras.</li>
+            <li><strong>Análise de rentabilidade</strong> — margem por categoria e por produto (SKU): você passa a saber quais itens dão lucro e quais drenam caixa.</li>
+            <li><strong>Precificação</strong> — preço competitivo em cada região, sem abrir mão de margem.</li>
+          </ul>
         </div>
-        <div class="sobre-mini-card">
-          <div class="sobre-mini-header">
-            <span class="sobre-mini-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></span>
-            <span class="sobre-mini-num">05</span>
+        <div class="pilar-card">
+          <div class="pilar-header">
+            <span class="sobre-mini-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></span>
+            <div>
+              <p class="pilar-title">Gestão Comercial &amp; JBP</p>
+              <p class="pilar-promessa">Vender mais e melhor com o que você já tem.</p>
+            </div>
+            <span class="pilar-num">02</span>
           </div>
-          <p class="sobre-mini-title">Estrutura mercadológica</p>
-          <p class="sobre-mini-desc">Sortimento, curva ABC e revisão da estrutura de categorias.</p>
+          <ul class="pilar-lista">
+            <li><strong>JBP (Joint Business Plan)</strong> — plano anual com seus fornecedores: metas, verbas e condições negociadas que viram margem.</li>
+            <li><strong>Estrutura mercadológica</strong> — sortimento e curva ABC para qualificar o mix: cada produto com um papel claro, mais venda no que importa e menos dinheiro parado em estoque.</li>
+            <li><strong>Planejamento de compra</strong> — giro e prazo de pagamento: comprar no momento certo, antes do reajuste.</li>
+            <li><strong>Projeto piloto</strong> — testar em poucas lojas antes de investir na rede inteira.</li>
+          </ul>
         </div>
-        <div class="sobre-mini-card">
-          <div class="sobre-mini-header">
-            <span class="sobre-mini-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg></span>
-            <span class="sobre-mini-num">06</span>
-          </div>
-          <p class="sobre-mini-title">Planejamento de compra</p>
-          <p class="sobre-mini-desc">Giro, prazo de pagamento e antecipação diante de reajuste.</p>
-        </div>
-        <div class="sobre-mini-card">
-          <div class="sobre-mini-header">
-            <span class="sobre-mini-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></span>
-            <span class="sobre-mini-num">07</span>
-          </div>
-          <p class="sobre-mini-title">Projeto piloto</p>
-          <p class="sobre-mini-desc">Lojas teste e espelho, com sugestão de replicar nas demais.</p>
-        </div>
-        <div class="sobre-mini-card">
-          <div class="sobre-mini-header">
+        <div class="pilar-card">
+          <div class="pilar-header">
             <span class="sobre-mini-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg></span>
-            <span class="sobre-mini-num">08</span>
+            <div>
+              <p class="pilar-title">Inteligência de Dados &amp; Mercado</p>
+              <p class="pilar-promessa">Decisão com evidência, não com intuição.</p>
+            </div>
+            <span class="pilar-num">03</span>
           </div>
-          <p class="sobre-mini-title">Painéis Gerenciais e de Mercado</p>
-          <p class="sobre-mini-desc">Do gerencial ao SKU, mais Nielsen, Scanntech e GFK, sem retrabalho.</p>
+          <ul class="pilar-lista">
+            <li><strong>Painéis gerenciais e de mercado</strong> — seus indicadores em um só lugar, cruzados com dados de mercado (Nielsen, Scanntech, GfK) para comparar seu desempenho com o da concorrência.</li>
+            <li><strong>Pesquisa de mercado</strong> — entender o que seu cliente compra, por que compra e o que vem pela frente.</li>
+          </ul>
         </div>
-        <div class="sobre-mini-card">
-          <div class="sobre-mini-header">
-            <span class="sobre-mini-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
-            <span class="sobre-mini-num">09</span>
-          </div>
-          <p class="sobre-mini-title">Pesquisa de mercado</p>
-          <p class="sobre-mini-desc">Comportamento de compra, percepção de marca e tendências.</p>
-        </div>
+        <a href="/servicos.html" class="pilares-link">Ver todos os serviços em detalhe →</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ENTREGÁVEIS ANALÍTICOS -->
-<section id="entregas">
-  <p class="section-label reveal">Entregáveis Analíticos</p>
-  <div class="entregas-grid reveal">
-    <div class="entrega">
-      <p class="entrega-title">Dashboards & Visualizações</p>
-      <p class="entrega-desc">Visão gerencial clara para facilitar a tomada de decisão no dia a dia.</p>
-    </div>
-    <div class="entrega">
-      <p class="entrega-title">Forecast & Diarização</p>
-      <p class="entrega-desc">Projeções e ritmo diário para saber se as vendas estão alinhadas à meta.</p>
-    </div>
-    <div class="entrega">
-      <p class="entrega-title">Estratégia de Precificação</p>
-      <p class="entrega-desc">Análise de preço alinhada à estratégia e ao mercado, com foco em rentabilizar o portfólio.</p>
-    </div>
-    <div class="entrega">
-      <p class="entrega-title">Mix & Portfólio</p>
-      <p class="entrega-desc">Revisão do mix para que cada produto tenha papel claro e contribua com a estratégia.</p>
-    </div>
-    <div class="entrega">
-      <p class="entrega-title">100% Personalizado</p>
-      <p class="entrega-desc">Cada entregável construído sob medida para a realidade e o contexto do cliente.</p>
-    </div>
-  </div>
-</section>
+<!-- ENTREGÁVEIS ANALÍTICOS: resumidos na faixa #diagnostico (id="entregas" lá) -->
 
 
 <!-- PROVA DE COMPETÊNCIA: CEASA -->
@@ -1953,14 +2051,18 @@
         <span class="pratica-badge"><span class="pratica-dot"></span> Público</span>
       </div>
       <p class="pratica-title">Confira uma das nossas entregas.</p>
+      <p class="pratica-desc">Painel de preços do <strong>CEASA Santa Catarina</strong>, atualizado todo dia: mais de 250 produtos, histórico do ano e tendência de alta ou queda, para comprar no momento certo.</p>
+      <div class="pratica-chips">
+        <span class="pratica-chip">Cotações diárias CEASA SC</span>
+        <span class="pratica-chip">Correlação clima × preço</span>
+        <span class="pratica-chip">Previsão 16 dias</span>
+        <span class="pratica-chip">10 cidades monitoradas</span>
+      </div>
+      <a href="/ceasa_dashboard/" class="pratica-link">Acessar o painel →</a>
     </div>
-    <div class="pratica-chips">
-      <span class="pratica-chip">Cotações diárias CEASA SC</span>
-      <span class="pratica-chip">Correlação clima × preço</span>
-      <span class="pratica-chip">Previsão 16 dias</span>
-      <span class="pratica-chip">10 cidades monitoradas</span>
-    </div>
-    <a href="/ceasa_dashboard/" class="pratica-link">Acessar o painel →</a>
+    <a href="/ceasa_dashboard/" class="pratica-preview" aria-label="Abrir o painel de preços CEASA SC">
+      <img src="/ceasa-preview.jpg" alt="Prévia do painel de preços CEASA SC: cotações dos últimos 7 dias, gráfico de preço do tomate ao longo de 2026 e tabela de tendências" width="1392" height="620" loading="lazy">
+    </a>
   </div>
 </section>
 
@@ -2058,7 +2160,6 @@
           <option>Painéis Gerenciais e de Mercado</option>
           <option>Pesquisa de Mercado</option>
           <option>Entrada no Mercado Brasileiro</option>
-          <option>Web Design e Desenvolvimento de Site</option>
           <option>Outro</option>
         </select>
       </div>
