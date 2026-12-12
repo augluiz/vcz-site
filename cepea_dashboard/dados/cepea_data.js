@@ -15400,7 +15400,7 @@ window.CEPEA_DATA = {
       ],
       "ok": true,
       "coleta_erro": "nenhuma linha de preço reconhecida na tabela",
-      "coleta_erro_em": "2026-12-11"
+      "coleta_erro_em": "2026-12-12"
     },
     {
       "id": "mandioca",
@@ -18736,7 +18736,7 @@ window.CEPEA_DATA = {
       ],
       "ok": true,
       "coleta_erro": "tabela 'imagenet-indicador1' não encontrada",
-      "coleta_erro_em": "2026-12-11"
+      "coleta_erro_em": "2026-12-12"
     },
     {
       "id": "ovos",
@@ -22079,7 +22079,7 @@ window.CEPEA_DATA = {
       ],
       "ok": true,
       "coleta_erro": "nenhuma linha de preço reconhecida na tabela",
-      "coleta_erro_em": "2026-12-11"
+      "coleta_erro_em": "2026-12-12"
     },
     {
       "id": "tilapia",
