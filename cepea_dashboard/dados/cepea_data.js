@@ -1,9 +1,9 @@
 /* Gerado por atualizar.py / atualizar_diario.py — não editar manualmente */
 window.CEPEA_DATA = {
-  "timestamp": "2026-12-11T22:58:14",
+  "timestamp": "2026-12-15T09:01:20",
   "fonte": "CEPEA/ESALQ-USP",
   "data_inicio": "01/01/2025",
-  "data_fim": "11/12/2026",
+  "data_fim": "15/12/2026",
   "produtos": [
     {
       "id": "acucar",
@@ -11,11 +11,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/sc 50kg",
       "praca": "São Paulo/SP",
       "cor": "#AB47BC",
-      "preco": 135.46,
-      "preco_ant": 135.03,
-      "variacao": 0.43,
-      "variacao_pct": 0.3184,
-      "data_ref": "2026-12-11",
+      "preco": 135.12,
+      "preco_ant": 135.46,
+      "variacao": -0.34,
+      "variacao_pct": -0.251,
+      "data_ref": "2026-12-14",
       "historico": [
         {
           "data": "2025-01-02",
@@ -1748,6 +1748,10 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-11",
           "preco": 135.46
+        },
+        {
+          "data": "2026-12-14",
+          "preco": 135.12
         }
       ],
       "ok": true
@@ -1758,11 +1762,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/arroba",
       "praca": "São Paulo/SP",
       "cor": "#78909C",
-      "preco": 457.02,
-      "preco_ant": 455.66,
-      "variacao": 1.36,
-      "variacao_pct": 0.2985,
-      "data_ref": "2026-12-11",
+      "preco": 459.02,
+      "preco_ant": 457.02,
+      "variacao": 2.0,
+      "variacao_pct": 0.4376,
+      "data_ref": "2026-12-14",
       "historico": [
         {
           "data": "2025-01-02",
@@ -3495,6 +3499,10 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-11",
           "preco": 457.02
+        },
+        {
+          "data": "2026-12-14",
+          "preco": 459.02
         }
       ],
       "ok": true
@@ -3505,11 +3513,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/sc 50kg",
       "praca": "RS/SC",
       "cor": "#E8D44D",
-      "preco": 80.5,
-      "preco_ant": 80.38,
-      "variacao": 0.12,
-      "variacao_pct": 0.1493,
-      "data_ref": "2026-12-11",
+      "preco": 80.63,
+      "preco_ant": 80.5,
+      "variacao": 0.13,
+      "variacao_pct": 0.1615,
+      "data_ref": "2026-12-14",
       "historico": [
         {
           "data": "2025-01-02",
@@ -5242,6 +5250,10 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-11",
           "preco": 80.5
+        },
+        {
+          "data": "2026-12-14",
+          "preco": 80.63
         }
       ],
       "ok": true
@@ -5252,11 +5264,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/cab.",
       "praca": "Mato Grosso",
       "cor": "#D2691E",
-      "preco": 3694.57,
-      "preco_ant": 3694.65,
-      "variacao": -0.08,
-      "variacao_pct": -0.0022,
-      "data_ref": "2026-12-11",
+      "preco": 3691.59,
+      "preco_ant": 3694.57,
+      "variacao": -2.98,
+      "variacao_pct": -0.0807,
+      "data_ref": "2026-12-14",
       "historico": [
         {
           "data": "2025-01-02",
@@ -6989,6 +7001,10 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-11",
           "preco": 3694.57
+        },
+        {
+          "data": "2026-12-14",
+          "preco": 3691.59
         }
       ],
       "ok": true
@@ -6999,11 +7015,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/arroba",
       "praca": "São Paulo/SP",
       "cor": "#E06060",
-      "preco": 395.0,
-      "preco_ant": 396.35,
-      "variacao": -1.35,
-      "variacao_pct": -0.3406,
-      "data_ref": "2026-12-11",
+      "preco": 394.55,
+      "preco_ant": 395.0,
+      "variacao": -0.45,
+      "variacao_pct": -0.1139,
+      "data_ref": "2026-12-14",
       "historico": [
         {
           "data": "2025-01-02",
@@ -8736,6 +8752,10 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-11",
           "preco": 395.0
+        },
+        {
+          "data": "2026-12-14",
+          "preco": 394.55
         }
       ],
       "ok": true
@@ -8746,11 +8766,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/sc 60kg",
       "praca": "Cerrado/MG",
       "cor": "#8D6E63",
-      "preco": 1656.52,
-      "preco_ant": 1667.79,
-      "variacao": -11.27,
-      "variacao_pct": -0.6757,
-      "data_ref": "2026-12-11",
+      "preco": 1654.6,
+      "preco_ant": 1656.52,
+      "variacao": -1.92,
+      "variacao_pct": -0.1159,
+      "data_ref": "2026-12-14",
       "historico": [
         {
           "data": "2025-01-02",
@@ -10483,6 +10503,10 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-11",
           "preco": 1656.52
+        },
+        {
+          "data": "2026-12-14",
+          "preco": 1654.6
         }
       ],
       "ok": true
@@ -12056,11 +12080,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/sc 60kg",
       "praca": "Distrito Federal",
       "cor": "#8B4513",
-      "preco": 323.2,
+      "preco": 324.9,
       "preco_ant": 323.2,
-      "variacao": 0.0,
-      "variacao_pct": null,
-      "data_ref": "2026-12-11",
+      "variacao": 1.7,
+      "variacao_pct": 0.526,
+      "data_ref": "2026-12-14",
       "historico": [
         {
           "data": "2026-09-21",
@@ -12125,6 +12149,10 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-11",
           "preco": 323.2
+        },
+        {
+          "data": "2026-12-14",
+          "preco": 324.9
         }
       ],
       "ok": true
@@ -12135,11 +12163,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/kg",
       "praca": "Paraná/PR",
       "cor": "#FF8C00",
-      "preco": 8.21,
+      "preco": 8.18,
       "preco_ant": 8.21,
-      "variacao": 0.0,
-      "variacao_pct": null,
-      "data_ref": "2026-12-11",
+      "variacao": -0.03,
+      "variacao_pct": -0.3654,
+      "data_ref": "2026-12-14",
       "historico": [
         {
           "data": "2025-01-02",
@@ -13872,6 +13900,10 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-11",
           "preco": 8.21
+        },
+        {
+          "data": "2026-12-14",
+          "preco": 8.18
         }
       ],
       "ok": true
@@ -15400,7 +15432,7 @@ window.CEPEA_DATA = {
       ],
       "ok": true,
       "coleta_erro": "nenhuma linha de preço reconhecida na tabela",
-      "coleta_erro_em": "2026-12-14"
+      "coleta_erro_em": "2026-12-15"
     },
     {
       "id": "mandioca",
@@ -15471,11 +15503,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/sc 60kg",
       "praca": "Campinas/SP",
       "cor": "#D4A830",
-      "preco": 66.36,
-      "preco_ant": 66.42,
-      "variacao": -0.06,
-      "variacao_pct": -0.0903,
-      "data_ref": "2026-12-11",
+      "preco": 66.17,
+      "preco_ant": 66.36,
+      "variacao": -0.19,
+      "variacao_pct": -0.2863,
+      "data_ref": "2026-12-14",
       "historico": [
         {
           "data": "2025-01-02",
@@ -17208,6 +17240,10 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-11",
           "preco": 66.36
+        },
+        {
+          "data": "2026-12-14",
+          "preco": 66.17
         }
       ],
       "ok": true
@@ -18736,7 +18772,7 @@ window.CEPEA_DATA = {
       ],
       "ok": true,
       "coleta_erro": "tabela 'imagenet-indicador1' não encontrada",
-      "coleta_erro_em": "2026-12-14"
+      "coleta_erro_em": "2026-12-15"
     },
     {
       "id": "ovos",
@@ -18744,11 +18780,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/cx 30dz",
       "praca": "Grande SP/SP",
       "cor": "#FFF3CD",
-      "preco": 143.42,
+      "preco": 144.68,
       "preco_ant": 143.42,
-      "variacao": 0.0,
-      "variacao_pct": null,
-      "data_ref": "2026-12-11",
+      "variacao": 1.26,
+      "variacao_pct": 0.8785,
+      "data_ref": "2026-12-14",
       "historico": [
         {
           "data": "2026-09-17",
@@ -18869,6 +18905,10 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-11",
           "preco": 143.42
+        },
+        {
+          "data": "2026-12-14",
+          "preco": 144.68
         }
       ],
       "ok": true
@@ -18879,11 +18919,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/sc 60kg",
       "praca": "Paranaguá/PR",
       "cor": "#4CAF50",
-      "preco": 166.59,
-      "preco_ant": 167.33,
-      "variacao": -0.74,
-      "variacao_pct": -0.4422,
-      "data_ref": "2026-12-11",
+      "preco": 166.25,
+      "preco_ant": 166.59,
+      "variacao": -0.34,
+      "variacao_pct": -0.2041,
+      "data_ref": "2026-12-14",
       "historico": [
         {
           "data": "2025-01-02",
@@ -20616,6 +20656,10 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-11",
           "preco": 166.59
+        },
+        {
+          "data": "2026-12-14",
+          "preco": 166.25
         }
       ],
       "ok": true
@@ -22079,7 +22123,7 @@ window.CEPEA_DATA = {
       ],
       "ok": true,
       "coleta_erro": "nenhuma linha de preço reconhecida na tabela",
-      "coleta_erro_em": "2026-12-14"
+      "coleta_erro_em": "2026-12-15"
     },
     {
       "id": "tilapia",
@@ -23658,11 +23702,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/sc 60kg",
       "praca": "Paraná/PR",
       "cor": "#FFA726",
-      "preco": 1578.11,
-      "preco_ant": 1578.09,
-      "variacao": 0.02,
-      "variacao_pct": 0.0013,
-      "data_ref": "2026-12-11",
+      "preco": 1584.07,
+      "preco_ant": 1578.11,
+      "variacao": 5.96,
+      "variacao_pct": 0.3777,
+      "data_ref": "2026-12-14",
       "historico": [
         {
           "data": "2025-01-02",
@@ -25395,6 +25439,10 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-11",
           "preco": 1578.11
+        },
+        {
+          "data": "2026-12-14",
+          "preco": 1584.07
         }
       ],
       "ok": true
