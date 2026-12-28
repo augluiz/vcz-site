@@ -1782,7 +1782,9 @@ window.CEPEA_DATA = {
           "preco": 139.59
         }
       ],
-      "ok": true
+      "ok": true,
+      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/acucar.aspx\", waiting until \"domcontentloaded\"\n",
+      "coleta_erro_em": "2026-12-28"
     },
     {
       "id": "algodao",
@@ -3561,7 +3563,9 @@ window.CEPEA_DATA = {
           "preco": 461.56
         }
       ],
-      "ok": true
+      "ok": true,
+      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/algodao.aspx\", waiting until \"domcontentloaded\"\n",
+      "coleta_erro_em": "2026-12-28"
     },
     {
       "id": "arroz",
@@ -8898,9 +8902,7 @@ window.CEPEA_DATA = {
           "preco": 395.2
         }
       ],
-      "ok": true,
-      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/boi-gordo.aspx\", waiting until \"domcontentloaded\"\n",
-      "coleta_erro_em": "2026-12-26"
+      "ok": true
     },
     {
       "id": "cafe",
@@ -10679,9 +10681,7 @@ window.CEPEA_DATA = {
           "preco": 1737.0
         }
       ],
-      "ok": true,
-      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/cafe.aspx\", waiting until \"domcontentloaded\"\n",
-      "coleta_erro_em": "2026-12-26"
+      "ok": true
     },
     {
       "id": "etanol",
@@ -12347,7 +12347,9 @@ window.CEPEA_DATA = {
           "preco": 326.04
         }
       ],
-      "ok": true
+      "ok": true,
+      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/feijao.aspx\", waiting until \"domcontentloaded\"\n",
+      "coleta_erro_em": "2026-12-28"
     },
     {
       "id": "frango",
@@ -14126,7 +14128,9 @@ window.CEPEA_DATA = {
           "preco": 8.24
         }
       ],
-      "ok": true
+      "ok": true,
+      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/frango.aspx\", waiting until \"domcontentloaded\"\n",
+      "coleta_erro_em": "2026-12-28"
     },
     {
       "id": "leite",
@@ -15651,8 +15655,8 @@ window.CEPEA_DATA = {
         }
       ],
       "ok": true,
-      "coleta_erro": "nenhuma linha de preço reconhecida na tabela",
-      "coleta_erro_em": "2026-12-26"
+      "coleta_erro": "Page.goto: Navigation to \"https://www.cepea.org.br/br/indicador/leite.aspx\" is interrupted by another navigation to \"https://www.cepea.org.br/br/indicador/feijao.aspx\"\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/leite.aspx\", waiting until \"domcontentloaded\"\n",
+      "coleta_erro_em": "2026-12-28"
     },
     {
       "id": "mandioca",
@@ -19028,7 +19032,7 @@ window.CEPEA_DATA = {
       ],
       "ok": true,
       "coleta_erro": "tabela 'imagenet-indicador1' não encontrada",
-      "coleta_erro_em": "2026-12-26"
+      "coleta_erro_em": "2026-12-28"
     },
     {
       "id": "ovos",
@@ -22435,7 +22439,7 @@ window.CEPEA_DATA = {
       ],
       "ok": true,
       "coleta_erro": "nenhuma linha de preço reconhecida na tabela",
-      "coleta_erro_em": "2026-12-26"
+      "coleta_erro_em": "2026-12-28"
     },
     {
       "id": "tilapia",
