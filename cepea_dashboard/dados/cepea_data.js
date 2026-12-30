@@ -1,9 +1,9 @@
 /* Gerado por atualizar.py / atualizar_diario.py — não editar manualmente */
 window.CEPEA_DATA = {
-  "timestamp": "2026-12-24T09:04:58",
+  "timestamp": "2026-12-30T15:56:15",
   "fonte": "CEPEA/ESALQ-USP",
   "data_inicio": "01/01/2025",
-  "data_fim": "24/12/2026",
+  "data_fim": "30/12/2026",
   "produtos": [
     {
       "id": "acucar",
@@ -11,11 +11,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/sc 50kg",
       "praca": "São Paulo/SP",
       "cor": "#AB47BC",
-      "preco": 139.59,
-      "preco_ant": 139.18,
-      "variacao": 0.41,
-      "variacao_pct": 0.2946,
-      "data_ref": "2026-12-23",
+      "preco": 139.45,
+      "preco_ant": 139.45,
+      "variacao": 0.0,
+      "variacao_pct": null,
+      "data_ref": "2026-12-29",
       "historico": [
         {
           "data": "2025-01-02",
@@ -1780,11 +1780,17 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-23",
           "preco": 139.59
+        },
+        {
+          "data": "2026-12-28",
+          "preco": 139.45
+        },
+        {
+          "data": "2026-12-29",
+          "preco": 139.45
         }
       ],
-      "ok": true,
-      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/acucar.aspx\", waiting until \"domcontentloaded\"\n",
-      "coleta_erro_em": "2026-12-28"
+      "ok": true
     },
     {
       "id": "algodao",
@@ -1792,11 +1798,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/arroba",
       "praca": "São Paulo/SP",
       "cor": "#78909C",
-      "preco": 461.56,
-      "preco_ant": 461.56,
-      "variacao": 0.0,
-      "variacao_pct": null,
-      "data_ref": "2026-12-23",
+      "preco": 461.37,
+      "preco_ant": 461.42,
+      "variacao": -0.05,
+      "variacao_pct": -0.0108,
+      "data_ref": "2026-12-29",
       "historico": [
         {
           "data": "2025-01-02",
@@ -3561,11 +3567,17 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-23",
           "preco": 461.56
+        },
+        {
+          "data": "2026-12-28",
+          "preco": 461.42
+        },
+        {
+          "data": "2026-12-29",
+          "preco": 461.37
         }
       ],
-      "ok": true,
-      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/algodao.aspx\", waiting until \"domcontentloaded\"\n",
-      "coleta_erro_em": "2026-12-28"
+      "ok": true
     },
     {
       "id": "arroz",
@@ -3577,7 +3589,7 @@ window.CEPEA_DATA = {
       "preco_ant": 80.63,
       "variacao": 0.0,
       "variacao_pct": null,
-      "data_ref": "2026-12-23",
+      "data_ref": "2026-12-29",
       "historico": [
         {
           "data": "2025-01-02",
@@ -5342,6 +5354,14 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-23",
           "preco": 80.63
+        },
+        {
+          "data": "2026-12-28",
+          "preco": 80.63
+        },
+        {
+          "data": "2026-12-29",
+          "preco": 80.63
         }
       ],
       "ok": true
@@ -5352,11 +5372,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/cab.",
       "praca": "Mato Grosso",
       "cor": "#D2691E",
-      "preco": 3694.12,
-      "preco_ant": 3689.51,
-      "variacao": 4.61,
-      "variacao_pct": 0.1249,
-      "data_ref": "2026-12-23",
+      "preco": 3705.69,
+      "preco_ant": 3702.54,
+      "variacao": 3.15,
+      "variacao_pct": 0.0851,
+      "data_ref": "2026-12-29",
       "historico": [
         {
           "data": "2025-01-02",
@@ -7121,6 +7141,14 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-23",
           "preco": 3694.12
+        },
+        {
+          "data": "2026-12-28",
+          "preco": 3702.54
+        },
+        {
+          "data": "2026-12-29",
+          "preco": 3705.69
         }
       ],
       "ok": true
@@ -7131,11 +7159,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/arroba",
       "praca": "São Paulo/SP",
       "cor": "#E06060",
-      "preco": 395.2,
-      "preco_ant": 394.0,
-      "variacao": 1.2,
-      "variacao_pct": 0.3046,
-      "data_ref": "2026-12-23",
+      "preco": 397.35,
+      "preco_ant": 396.0,
+      "variacao": 1.35,
+      "variacao_pct": 0.3409,
+      "data_ref": "2026-12-29",
       "historico": [
         {
           "data": "2025-01-02",
@@ -8900,6 +8928,14 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-23",
           "preco": 395.2
+        },
+        {
+          "data": "2026-12-28",
+          "preco": 396.0
+        },
+        {
+          "data": "2026-12-29",
+          "preco": 397.35
         }
       ],
       "ok": true
@@ -8910,11 +8946,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/sc 60kg",
       "praca": "Cerrado/MG",
       "cor": "#8D6E63",
-      "preco": 1737.0,
-      "preco_ant": 1699.04,
-      "variacao": 37.96,
-      "variacao_pct": 2.2342,
-      "data_ref": "2026-12-23",
+      "preco": 1704.37,
+      "preco_ant": 1721.83,
+      "variacao": -17.46,
+      "variacao_pct": -1.014,
+      "data_ref": "2026-12-29",
       "historico": [
         {
           "data": "2025-01-02",
@@ -10679,6 +10715,14 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-23",
           "preco": 1737.0
+        },
+        {
+          "data": "2026-12-28",
+          "preco": 1721.83
+        },
+        {
+          "data": "2026-12-29",
+          "preco": 1704.37
         }
       ],
       "ok": true
@@ -12264,7 +12308,7 @@ window.CEPEA_DATA = {
       "preco_ant": 326.04,
       "variacao": 0.0,
       "variacao_pct": null,
-      "data_ref": "2026-12-23",
+      "data_ref": "2026-12-29",
       "historico": [
         {
           "data": "2026-09-21",
@@ -12345,11 +12389,13 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-23",
           "preco": 326.04
+        },
+        {
+          "data": "2026-12-29",
+          "preco": 326.04
         }
       ],
-      "ok": true,
-      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/feijao.aspx\", waiting until \"domcontentloaded\"\n",
-      "coleta_erro_em": "2026-12-28"
+      "ok": true
     },
     {
       "id": "frango",
@@ -12357,11 +12403,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/kg",
       "praca": "Paraná/PR",
       "cor": "#FF8C00",
-      "preco": 8.24,
-      "preco_ant": 8.21,
-      "variacao": 0.03,
-      "variacao_pct": 0.3654,
-      "data_ref": "2026-12-23",
+      "preco": 8.28,
+      "preco_ant": 8.23,
+      "variacao": 0.05,
+      "variacao_pct": 0.6075,
+      "data_ref": "2026-12-29",
       "historico": [
         {
           "data": "2025-01-02",
@@ -14126,11 +14172,17 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-23",
           "preco": 8.24
+        },
+        {
+          "data": "2026-12-28",
+          "preco": 8.23
+        },
+        {
+          "data": "2026-12-29",
+          "preco": 8.28
         }
       ],
-      "ok": true,
-      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/frango.aspx\", waiting until \"domcontentloaded\"\n",
-      "coleta_erro_em": "2026-12-28"
+      "ok": true
     },
     {
       "id": "leite",
@@ -15655,8 +15707,8 @@ window.CEPEA_DATA = {
         }
       ],
       "ok": true,
-      "coleta_erro": "Page.goto: Navigation to \"https://www.cepea.org.br/br/indicador/leite.aspx\" is interrupted by another navigation to \"https://www.cepea.org.br/br/indicador/feijao.aspx\"\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/leite.aspx\", waiting until \"domcontentloaded\"\n",
-      "coleta_erro_em": "2026-12-28"
+      "coleta_erro": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cepea.org.br/br/indicador/leite.aspx\", waiting until \"domcontentloaded\"\n",
+      "coleta_erro_em": "2026-12-30"
     },
     {
       "id": "mandioca",
@@ -15735,11 +15787,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/sc 60kg",
       "praca": "Campinas/SP",
       "cor": "#D4A830",
-      "preco": 65.92,
-      "preco_ant": 65.87,
-      "variacao": 0.05,
-      "variacao_pct": 0.0759,
-      "data_ref": "2026-12-23",
+      "preco": 65.85,
+      "preco_ant": 65.88,
+      "variacao": -0.03,
+      "variacao_pct": -0.0455,
+      "data_ref": "2026-12-29",
       "historico": [
         {
           "data": "2025-01-02",
@@ -17504,6 +17556,14 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-23",
           "preco": 65.92
+        },
+        {
+          "data": "2026-12-28",
+          "preco": 65.88
+        },
+        {
+          "data": "2026-12-29",
+          "preco": 65.85
         }
       ],
       "ok": true
@@ -19032,7 +19092,7 @@ window.CEPEA_DATA = {
       ],
       "ok": true,
       "coleta_erro": "tabela 'imagenet-indicador1' não encontrada",
-      "coleta_erro_em": "2026-12-28"
+      "coleta_erro_em": "2026-12-30"
     },
     {
       "id": "ovos",
@@ -19040,11 +19100,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/cx 30dz",
       "praca": "Grande SP/SP",
       "cor": "#FFF3CD",
-      "preco": 142.54,
-      "preco_ant": 142.63,
-      "variacao": -0.09,
-      "variacao_pct": -0.0631,
-      "data_ref": "2026-12-23",
+      "preco": 131.74,
+      "preco_ant": 131.3,
+      "variacao": 0.44,
+      "variacao_pct": 0.3351,
+      "data_ref": "2026-12-29",
       "historico": [
         {
           "data": "2026-09-17",
@@ -19197,6 +19257,14 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-23",
           "preco": 142.54
+        },
+        {
+          "data": "2026-12-28",
+          "preco": 131.3
+        },
+        {
+          "data": "2026-12-29",
+          "preco": 131.74
         }
       ],
       "ok": true
@@ -19207,11 +19275,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/sc 60kg",
       "praca": "Paranaguá/PR",
       "cor": "#4CAF50",
-      "preco": 160.64,
-      "preco_ant": 163.05,
-      "variacao": -2.41,
-      "variacao_pct": -1.4781,
-      "data_ref": "2026-12-23",
+      "preco": 157.9,
+      "preco_ant": 159.44,
+      "variacao": -1.54,
+      "variacao_pct": -0.9659,
+      "data_ref": "2026-12-29",
       "historico": [
         {
           "data": "2025-01-02",
@@ -20976,6 +21044,14 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-23",
           "preco": 160.64
+        },
+        {
+          "data": "2026-12-28",
+          "preco": 159.44
+        },
+        {
+          "data": "2026-12-29",
+          "preco": 157.9
         }
       ],
       "ok": true
@@ -22439,7 +22515,7 @@ window.CEPEA_DATA = {
       ],
       "ok": true,
       "coleta_erro": "nenhuma linha de preço reconhecida na tabela",
-      "coleta_erro_em": "2026-12-28"
+      "coleta_erro_em": "2026-12-30"
     },
     {
       "id": "tilapia",
@@ -24026,11 +24102,11 @@ window.CEPEA_DATA = {
       "unidade": "R$/sc 60kg",
       "praca": "Paraná/PR",
       "cor": "#FFA726",
-      "preco": 1600.49,
-      "preco_ant": 1598.13,
-      "variacao": 2.36,
-      "variacao_pct": 0.1477,
-      "data_ref": "2026-12-23",
+      "preco": 1596.96,
+      "preco_ant": 1600.49,
+      "variacao": -3.53,
+      "variacao_pct": -0.2206,
+      "data_ref": "2026-12-29",
       "historico": [
         {
           "data": "2025-01-02",
@@ -25795,6 +25871,14 @@ window.CEPEA_DATA = {
         {
           "data": "2026-12-23",
           "preco": 1600.49
+        },
+        {
+          "data": "2026-12-28",
+          "preco": 1600.49
+        },
+        {
+          "data": "2026-12-29",
+          "preco": 1596.96
         }
       ],
       "ok": true
